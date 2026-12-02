@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Pomodoro</string>
+
+    <!-- Navigation -->
+    <string name="nav_timer">Timer</string>
+    <string name="nav_stats">Stats</string>
+
+    <!-- Auth -->
+    <string name="auth_subtitle">Minimal focus timer with synced daily calendar &amp; cycle stats</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_signed_in_account">Signed in with Google</string>
+    <string name="action_sign_out">Sign out</string>
+
+    <!-- Modes -->
+    <string name="mode_focus">Focus</string>
+    <string name="mode_short_break">Short</string>
+    <string name="mode_long_break">Long</string>
+    <string name="mode_short_break_full">Short break</string>
+    <string name="mode_long_break_full">Long break</string>
+
+    <!-- Status & Controls -->
+    <string name="status_ready">Ready</string>
+    <string name="status_running">In flow</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_done">Complete</string>
+    <string name="focus_cycle_progress">Focus · %1$d of %2$d</string>
+    <string name="short_break_cycle_progress">Short break · %1$d of %2$d</string>
+    <string name="today_sessions_count">%1$d today</string>
+    <string name="today_minutes_summary">%1$d sessions · %2$d min focused today</string>
+    <string name="action_start">Start timer</string>
+    <string name="action_pause">Pause timer</string>
+    <string name="action_reset">Reset timer</string>
+    <string name="action_skip">Next session</string>
+    <string name="action_add_minute">+1 min</string>
+    <string name="action_settings">Timer settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_reset_today">Reset</string>
+    <string name="action_restore_defaults">Restore defaults</string>
+
+    <!-- Stats -->
+    <string name="stats_screen_title">Progress</string>
+    <string name="stats_activity_title">Activity</string>
+    <string name="stats_year_active_summary">%1$d focus · %2$d active days</string>
+    <string name="stats_prev_year">Previous year</string>
+    <string name="stats_next_year">Next year</string>
+    <string name="stats_legend_less">Less</string>
+    <string name="stats_legend_more">More</string>
+    <string name="stats_day_breakdown">%1$d focus · %2$d cyc · %3$dm</string>
+    <string name="stats_no_sessions_day">No focus logged</string>
+    <string name="stats_month_pill_summary">%1$s: %2$d focus (%3$dm)</string>
+    <string name="stats_year_pill_summary">%1$d: %2$dm</string>
+    <string name="stats_tile_focused">Focused</string>
+    <string name="stats_tile_cycles">Full cycles</string>
+    <string name="stats_streak_days">%1$dd</string>
+    <string name="stats_tile_streak">Best %1$dd</string>
+    <string name="stats_empty_tip">Complete a focus session to light up today\'s square and start tracking your cycles.</string>
+    <string name="stats_metric_sessions">Focus</string>
+    <string name="stats_metric_cycles">Cycles</string>
+    <string name="stats_metric_minutes">Minutes</string>
+    <string name="stats_weekly_title">Weekly</string>
+    <string name="stats_monthly_title">Monthly</string>
+    <string name="stats_chart_totals">%1$d focus · %2$d cycles · %3$d min</string>
+    <string name="stats_prev_week">Previous week</string>
+    <string name="stats_next_week">Next week</string>
+    <string name="stats_prev_month">Previous month</string>
+    <string name="stats_next_month">Next month</string>
+    <string name="stats_by_weeks">By week</string>
+    <string name="stats_by_months">By month</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_durations">Durations</string>
+    <string name="settings_section_flow">Flow</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_today">Today</string>
+    <string name="settings_section_account">Account</string>
+
+    <string name="setting_focus_minutes">Focus</string>
+    <string name="setting_short_break_minutes">Short break</string>
+    <string name="setting_long_break_minutes">Long break</string>
+    <string name="setting_cycles_before_long">Sessions per cycle</string>
+    <string name="unit_min">%1$d min</string>
+    <string name="unit_cycles">%1$d</string>
+
+    <string name="setting_continuous_flow">Continuous cycle</string>
+    <string name="setting_continuous_flow_subtitle">Focus + short × %1$d, then long break, non-stop</string>
+    <string name="setting_sound">Chime on complete</string>
+    <string name="setting_haptics">Haptic feedback</string>
+    <string name="setting_keep_screen_on">Keep screen on</string>
+
+    <string name="setting_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_dynamic_color">Dynamic color</string>
+    <string name="setting_dynamic_color_subtitle">Match Android wallpaper palette</string>
+</resources>

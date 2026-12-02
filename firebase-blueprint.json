@@ -1,0 +1,68 @@
+{
+  "entities": {
+    "DailyProgress": {
+      "title": "DailyProgress",
+      "description": "Aggregated daily Pomodoro focus sessions, completed full cycles, and focused minutes for a single calendar date.",
+      "type": "object",
+      "properties": {
+        "dateKey": {
+          "type": "string",
+          "description": "ISO local calendar date string YYYY-MM-DD matching the document ID."
+        },
+        "year": {
+          "type": "integer",
+          "description": "Four-digit calendar year (2020-2100)."
+        },
+        "month": {
+          "type": "integer",
+          "description": "Calendar month number (1-12)."
+        },
+        "dayOfMonth": {
+          "type": "integer",
+          "description": "Calendar day of month (1-31)."
+        },
+        "focusSessions": {
+          "type": "integer",
+          "description": "Total completed focus sessions on this date."
+        },
+        "completedCycles": {
+          "type": "integer",
+          "description": "Total completed full Pomodoro cycles (4 focus + short breaks + long break) on this date."
+        },
+        "focusMinutes": {
+          "type": "integer",
+          "description": "Total focused minutes logged on this date."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() when the day record is created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp() on each progress increment."
+        }
+      },
+      "required": [
+        "dateKey",
+        "year",
+        "month",
+        "dayOfMonth",
+        "focusSessions",
+        "completedCycles",
+        "focusMinutes",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/dailyProgress/{dateKey}": {
+      "schema": {
+        "$ref": "#/entities/DailyProgress"
+      },
+      "description": "Per-user daily Pomodoro progress documents keyed by YYYY-MM-DD for calendar heatmaps and weekly/monthly/yearly cycle charts."
+    }
+  }
+}
